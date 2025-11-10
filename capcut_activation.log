@@ -1,0 +1,33 @@
+2025-11-11 00:05:07,621 - INFO - Tool started
+2025-11-11 00:05:07,634 - INFO - Searching for process: CapCut.exe
+2025-11-11 00:05:08,115 - INFO - Found 0 process(es)
+2025-11-11 00:05:09,120 - INFO - No CapCut instances found
+2025-11-11 00:05:09,120 - WARNING - No installations found
+2025-11-11 00:05:32,757 - INFO - Tool started
+2025-11-11 00:05:32,801 - INFO - Searching for process: CapCut.exe
+2025-11-11 00:05:34,041 - INFO - Found 10 process(es)
+2025-11-11 00:05:35,053 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.4.0.3037\VECreator.dll
+2025-11-11 00:05:35,186 - INFO - Process 600 terminated
+2025-11-11 00:05:35,188 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.4.0.3037\VECreator.dll
+2025-11-11 00:05:35,266 - INFO - Process 608 terminated
+2025-11-11 00:05:35,267 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.4.0.3037\VECreator.dll
+2025-11-11 00:05:35,426 - INFO - Process 1808 terminated
+2025-11-11 00:05:35,434 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.4.0.3037\VECreator.dll
+2025-11-11 00:05:35,540 - INFO - Process 3952 terminated
+2025-11-11 00:05:35,541 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.4.0.3037\VECreator.dll
+2025-11-11 00:05:35,593 - INFO - Process 9128 terminated
+2025-11-11 00:05:35,593 - WARNING - Failed to kill process 9328: process PID not found (pid=9328)
+2025-11-11 00:05:35,594 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.4.0.3037\VECreator.dll
+2025-11-11 00:05:35,846 - INFO - Process 11288 terminated
+2025-11-11 00:05:35,846 - WARNING - Failed to kill process 12712: process PID not found (pid=12712)
+2025-11-11 00:05:35,847 - WARNING - Failed to kill process 13172: process PID not found (pid=13172)
+2025-11-11 00:05:35,847 - WARNING - Failed to kill process 14036: process PID not found (pid=14036)
+2025-11-11 00:05:35,848 - INFO - Searching for process: CapCut.exe
+2025-11-11 00:05:35,853 - INFO - Found 0 process(es)
+2025-11-11 00:05:35,855 - INFO - All CapCut instances closed
+2025-11-11 00:05:55,274 - INFO - User selected: Pro Features
+2025-11-11 00:05:55,276 - INFO - Applying patch: pro=True
+2025-11-11 00:05:55,277 - INFO - Creating backup files
+2025-11-11 00:05:56,356 - INFO - Backup files created successfully
+2025-11-11 00:05:57,208 - INFO - Pro version applied successfully
+2025-11-11 00:05:57,209 - INFO - Success: 1/1 installations
