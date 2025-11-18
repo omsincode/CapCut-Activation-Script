@@ -1,5 +1,5 @@
 """
-CapCut Activation Tool
+CapCut Activation Script
 Created by: omsincode
 Version: 2.0
 """
@@ -73,11 +73,11 @@ def get_exe_path(pid: int) -> Optional[str]:
 
 def show_banner() -> None:
     """Display welcome banner."""
-    ctypes.windll.kernel32.SetConsoleTitleW("CapCut Activation Tool - omsincode")
-    title = Text("CapCut Activation Tool", style="bold cyan", justify="center")
+    ctypes.windll.kernel32.SetConsoleTitleW("CapCut Activation Script - omsincode")
+    title = Text("CapCut Activation Script", style="bold cyan", justify="center")
     subtitle = Text("by omsincode v2.0", style="bright_white", justify="center")
     console.print(Panel(Text.assemble(title, "\n", subtitle), border_style="green"))
-    logger.info("Tool started")
+    logger.info("Script started")
 
 
 def cleanup_watermark(exe_dir: str) -> bool:

@@ -31,3 +31,215 @@
 2025-11-11 00:05:56,356 - INFO - Backup files created successfully
 2025-11-11 00:05:57,208 - INFO - Pro version applied successfully
 2025-11-11 00:05:57,209 - INFO - Success: 1/1 installations
+2025-11-18 21:58:10,866 - INFO - Tool started
+2025-11-18 21:58:10,883 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:11,409 - INFO - Found 7 process(es)
+2025-11-18 21:58:12,415 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 21:58:12,432 - INFO - Watermark removed: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\Resources\watermark
+2025-11-18 21:58:12,449 - INFO - Process 7556 terminated
+2025-11-18 21:58:12,449 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 21:58:12,508 - INFO - Process 12676 terminated
+2025-11-18 21:58:12,509 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 21:58:12,561 - INFO - Process 12904 terminated
+2025-11-18 21:58:12,561 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 21:58:13,087 - INFO - Process 13452 terminated
+2025-11-18 21:58:13,096 - WARNING - Failed to kill process 14060: process PID not found (pid=14060)
+2025-11-18 21:58:13,096 - WARNING - Failed to kill process 14576: process PID not found (pid=14576)
+2025-11-18 21:58:13,096 - WARNING - Failed to kill process 14964: process PID not found (pid=14964)
+2025-11-18 21:58:13,097 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:13,103 - INFO - Found 1 process(es)
+2025-11-18 21:58:13,304 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:13,309 - INFO - Found 1 process(es)
+2025-11-18 21:58:13,510 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:13,515 - INFO - Found 1 process(es)
+2025-11-18 21:58:13,716 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:13,723 - INFO - Found 1 process(es)
+2025-11-18 21:58:13,923 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:13,929 - INFO - Found 1 process(es)
+2025-11-18 21:58:14,130 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:14,137 - INFO - Found 1 process(es)
+2025-11-18 21:58:14,337 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:14,342 - INFO - Found 1 process(es)
+2025-11-18 21:58:14,543 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:14,549 - INFO - Found 1 process(es)
+2025-11-18 21:58:14,750 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:14,756 - INFO - Found 1 process(es)
+2025-11-18 21:58:14,957 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:14,962 - INFO - Found 1 process(es)
+2025-11-18 21:58:15,163 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:15,171 - INFO - Found 1 process(es)
+2025-11-18 21:58:15,373 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:15,379 - INFO - Found 1 process(es)
+2025-11-18 21:58:15,581 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:15,588 - INFO - Found 1 process(es)
+2025-11-18 21:58:15,789 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:15,795 - INFO - Found 1 process(es)
+2025-11-18 21:58:15,996 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:16,004 - INFO - Found 1 process(es)
+2025-11-18 21:58:16,205 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:16,212 - INFO - Found 1 process(es)
+2025-11-18 21:58:16,414 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:16,421 - INFO - Found 1 process(es)
+2025-11-18 21:58:16,622 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:16,627 - INFO - Found 1 process(es)
+2025-11-18 21:58:16,829 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:16,836 - INFO - Found 1 process(es)
+2025-11-18 21:58:17,038 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:17,043 - INFO - Found 1 process(es)
+2025-11-18 21:58:17,244 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:17,251 - INFO - Found 1 process(es)
+2025-11-18 21:58:17,452 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:17,459 - INFO - Found 1 process(es)
+2025-11-18 21:58:17,660 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:17,667 - INFO - Found 1 process(es)
+2025-11-18 21:58:17,869 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:17,874 - INFO - Found 1 process(es)
+2025-11-18 21:58:18,075 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:18,082 - INFO - Found 1 process(es)
+2025-11-18 21:58:18,283 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:18,289 - INFO - Found 1 process(es)
+2025-11-18 21:58:18,490 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:18,497 - INFO - Found 1 process(es)
+2025-11-18 21:58:18,698 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:18,705 - INFO - Found 1 process(es)
+2025-11-18 21:58:18,905 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:18,911 - INFO - Found 1 process(es)
+2025-11-18 21:58:19,112 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:19,118 - INFO - Found 1 process(es)
+2025-11-18 21:58:19,319 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:19,325 - INFO - Found 1 process(es)
+2025-11-18 21:58:19,526 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:19,532 - INFO - Found 1 process(es)
+2025-11-18 21:58:19,733 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:19,739 - INFO - Found 1 process(es)
+2025-11-18 21:58:19,940 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:19,946 - INFO - Found 1 process(es)
+2025-11-18 21:58:20,147 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:20,153 - INFO - Found 1 process(es)
+2025-11-18 21:58:20,354 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:20,360 - INFO - Found 1 process(es)
+2025-11-18 21:58:20,561 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:20,569 - INFO - Found 1 process(es)
+2025-11-18 21:58:20,770 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:20,776 - INFO - Found 1 process(es)
+2025-11-18 21:58:20,977 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:20,985 - INFO - Found 1 process(es)
+2025-11-18 21:58:21,185 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:21,191 - INFO - Found 1 process(es)
+2025-11-18 21:58:21,392 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:21,397 - INFO - Found 1 process(es)
+2025-11-18 21:58:21,598 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:21,604 - INFO - Found 1 process(es)
+2025-11-18 21:58:21,805 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:21,812 - INFO - Found 1 process(es)
+2025-11-18 21:58:22,013 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:22,019 - INFO - Found 1 process(es)
+2025-11-18 21:58:22,220 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:22,225 - INFO - Found 1 process(es)
+2025-11-18 21:58:22,426 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:22,434 - INFO - Found 1 process(es)
+2025-11-18 21:58:22,635 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:22,639 - INFO - Found 1 process(es)
+2025-11-18 21:58:22,841 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:22,847 - INFO - Found 1 process(es)
+2025-11-18 21:58:23,048 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:23,053 - INFO - Found 1 process(es)
+2025-11-18 21:58:23,254 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:23,260 - INFO - Found 1 process(es)
+2025-11-18 21:58:23,461 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:23,469 - INFO - Found 1 process(es)
+2025-11-18 21:58:23,669 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:23,674 - INFO - Found 1 process(es)
+2025-11-18 21:58:23,875 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:23,883 - INFO - Found 1 process(es)
+2025-11-18 21:58:24,084 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:24,090 - INFO - Found 1 process(es)
+2025-11-18 21:58:24,291 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:24,298 - INFO - Found 1 process(es)
+2025-11-18 21:58:24,498 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:24,504 - INFO - Found 1 process(es)
+2025-11-18 21:58:24,704 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:24,710 - INFO - Found 1 process(es)
+2025-11-18 21:58:24,911 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:24,919 - INFO - Found 1 process(es)
+2025-11-18 21:58:25,120 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:25,125 - INFO - Found 1 process(es)
+2025-11-18 21:58:25,326 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:25,334 - INFO - Found 1 process(es)
+2025-11-18 21:58:25,536 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:25,543 - INFO - Found 1 process(es)
+2025-11-18 21:58:25,744 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:25,752 - INFO - Found 1 process(es)
+2025-11-18 21:58:25,953 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:25,959 - INFO - Found 1 process(es)
+2025-11-18 21:58:26,160 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:26,167 - INFO - Found 1 process(es)
+2025-11-18 21:58:26,368 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:26,374 - INFO - Found 1 process(es)
+2025-11-18 21:58:26,575 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:26,583 - INFO - Found 1 process(es)
+2025-11-18 21:58:26,784 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:26,789 - INFO - Found 1 process(es)
+2025-11-18 21:58:26,990 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:26,997 - INFO - Found 1 process(es)
+2025-11-18 21:58:27,198 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:27,203 - INFO - Found 1 process(es)
+2025-11-18 21:58:27,404 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:27,409 - INFO - Found 1 process(es)
+2025-11-18 21:58:27,610 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:27,616 - INFO - Found 1 process(es)
+2025-11-18 21:58:27,817 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:27,822 - INFO - Found 1 process(es)
+2025-11-18 21:58:28,023 - INFO - Searching for process: CapCut.exe
+2025-11-18 21:58:28,030 - INFO - Found 0 process(es)
+2025-11-18 21:58:28,033 - INFO - All CapCut instances closed
+2025-11-18 21:58:33,014 - INFO - User selected: Pro Features
+2025-11-18 21:58:33,020 - INFO - Applying patch: pro=True
+2025-11-18 21:58:33,021 - INFO - Creating backup files
+2025-11-18 21:58:34,186 - INFO - Backup files created successfully
+2025-11-18 21:58:35,109 - INFO - Pro version applied successfully
+2025-11-18 21:58:35,111 - INFO - Success: 1/1 installations
+2025-11-18 22:04:21,335 - INFO - Tool started
+2025-11-18 22:04:21,350 - INFO - Searching for process: CapCut.exe
+2025-11-18 22:04:21,964 - INFO - Found 8 process(es)
+2025-11-18 22:04:22,969 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:04:22,986 - INFO - Process 1160 terminated
+2025-11-18 22:04:22,986 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:04:23,012 - INFO - Process 2096 terminated
+2025-11-18 22:04:23,013 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:04:23,087 - INFO - Process 3604 terminated
+2025-11-18 22:04:23,088 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:04:23,134 - INFO - Process 4484 terminated
+2025-11-18 22:04:23,134 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:04:23,152 - INFO - Process 8564 terminated
+2025-11-18 22:04:23,153 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:06:11,954 - INFO - Tool started
+2025-11-18 22:06:11,964 - INFO - Searching for process: CapCut.exe
+2025-11-18 22:06:12,550 - INFO - Found 8 process(es)
+2025-11-18 22:06:13,555 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:06:13,621 - INFO - Process 2436 terminated
+2025-11-18 22:06:13,622 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:06:13,682 - INFO - Process 9020 terminated
+2025-11-18 22:06:13,683 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:06:13,722 - INFO - Process 10984 terminated
+2025-11-18 22:06:13,723 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:06:13,749 - INFO - Process 11216 terminated
+2025-11-18 22:06:13,749 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:06:13,769 - INFO - Process 11400 terminated
+2025-11-18 22:06:13,770 - INFO - Found DLL: C:\Users\omsincode\AppData\Local\CapCut\Apps\7.5.0.3053\VECreator.dll
+2025-11-18 22:06:14,029 - INFO - Process 11792 terminated
+2025-11-18 22:06:14,030 - WARNING - Failed to kill process 13384: process PID not found (pid=13384)
+2025-11-18 22:06:14,030 - WARNING - Failed to kill process 14592: process PID not found (pid=14592)
+2025-11-18 22:06:14,031 - INFO - Searching for process: CapCut.exe
+2025-11-18 22:06:14,038 - INFO - Found 0 process(es)
+2025-11-18 22:06:14,040 - INFO - All CapCut instances closed
+2025-11-18 22:06:17,344 - INFO - User selected: Pro Features
+2025-11-18 22:06:17,346 - INFO - Applying patch: pro=True
+2025-11-18 22:06:17,347 - INFO - Backup files already exist
+2025-11-18 22:06:17,761 - INFO - Pro version applied successfully
+2025-11-18 22:06:17,762 - INFO - Success: 1/1 installations
+2025-11-18 22:06:59,288 - INFO - Script started
+2025-11-18 22:06:59,295 - INFO - Searching for process: CapCut.exe
+2025-11-18 22:06:59,772 - INFO - Found 0 process(es)
+2025-11-18 22:07:00,776 - INFO - No CapCut instances found
+2025-11-18 22:07:00,777 - WARNING - No installations found
